@@ -11,7 +11,7 @@
 
 <pre>
 ├── 💻 Focus — Web & Backend Development
-├── 🧠 Problem Solving — C++ / DSA
+├── 🧠 Problem Solving — JAVA / DSA
 └── 🌐 Status — Always learning, always building
 </pre>
 
@@ -25,12 +25,12 @@
 ### `> tech`
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,github,postgres,vscode,prisma&perline=8" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,java,github,postgres,vscode,prisma&perline=8" />
 </p>
 
 <div align="center">
 
-**Working with** `TypeScript` · `React` · `JavaScript` · `Next JS` · `Git` · `GitHub` · `MySQL`
+**Working with** `TypeScript` · `React` · `JavaScript` · `Next JS` · `Git` · `GitHub` · `Java`
 
 **Exploring next** `React` · `Backend Development` · `APIs`
 
