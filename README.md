@@ -30,7 +30,7 @@
 
 <div align="center">
 
-**Working with** `TypeScript` · `React` · `JavaScript` · `Next JS` · `Git` · `GitHub` · `Java`
+**Working with** `TypeScript` · `React` · `JavaScript` · `Next JS` · `Git` · `GitHub` · `Database`
 
 **Exploring next** `React` · `Backend Development` · `APIs`
 
@@ -41,7 +41,7 @@
 <pre>
 building:      Web development projects
 learning:      JavaScript → React → Backend
-practicing:    C++ & Data Structures
+practicing:    Js/Ts & Data Structures
 improving:     Git workflows & project documentation
 </pre>
 
