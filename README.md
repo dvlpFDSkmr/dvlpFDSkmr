@@ -1,18 +1,19 @@
 <div align="center">
 
-# 👋
+# Hi, I'm Dev 👋
 
-**Learning software engineering fundamentals.**
+**Full-stack developer working with TypeScript, React and Next.js.**
 
 </div>
+
 ---
 
 ### `$ whoami`
 
 <pre>
-├── 💻 Focus — Web & Backend Development
-├── 🧠 Problem Solving — JAVA / DSA
-└── 🌐 Status — Always learning, always building
+├── 💻 Work      Full-stack web development
+├── 🧠 Practice  C++, DSA, OS, DBMS, Networks
+└── 🌐 Interest  How real systems work under the hood
 </pre>
 
 ### `> stats` (Public + Private)
@@ -25,24 +26,23 @@
 ### `> tech`
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,github,postgres,vscode,prisma&perline=8" />
+  <img src="https://skillicons.dev/icons?i=ts,cpp,react,nextjs,postgres,prisma,git,github,vscode&perline=9" alt="Tech stack" />
 </p>
 
 <div align="center">
 
-**Working with** `TypeScript` · `React` · `JavaScript` · `Next JS` · `Git` · `GitHub` · `Database`
+**Working with** `TypeScript` · `React` · `Next.js` · `PostgreSQL` · `Prisma`
 
-**Exploring next** `React` · `Backend Development` · `APIs`
+**Practicing** `C++` · `DSA` · `OOP` · `Operating Systems` · `DBMS` · `Computer Networks` · `System Design`
 
 </div>
 
 ### `> currently`
 
 <pre>
-building:      Web development projects
-learning:      JavaScript → React → Backend
-practicing:    Js/Ts & Data Structures
-improving:     Git workflows & project documentation
+building:      full-stack web apps
+practicing:    <a href="https://github.com/dvlpFDSkmr/think-in-code">think-in-code</a> (C++, DSA and systems)
+improving:     debugging, API design and documentation
 </pre>
 
 ---
@@ -51,6 +51,6 @@ improving:     Git workflows & project documentation
 
 **Build. Break. Debug. Repeat.**
 
-<sub>Always learning — one commit at a time.</sub>
+<sub>One commit at a time.</sub>
 
 </div>
