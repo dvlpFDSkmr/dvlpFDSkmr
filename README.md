@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Dev 👋
+# Hi 👋
 
 **Full-stack developer working with TypeScript, React and Next.js.**
 
